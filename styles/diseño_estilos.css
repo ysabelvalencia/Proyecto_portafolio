@@ -41,7 +41,10 @@ body {
   /* Lista de habilidades */
   ul {
     margin-top: 10px;
-    padding-left: 20px;
+    padding: 10px 20px;
+    background-color: beige;
+    border: 1px solid #d6c9a1;
+    border-radius: 5px;
   }
   
   li {
